@@ -667,6 +667,8 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 14px)}
    DIRECTORS
    ========================================================= */
 .dir-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(276px,1fr));gap:18px}
+/* one director: keep the card card-sized instead of stretching across the row */
+.dir-card:only-child{max-width:460px}
 .dir-card{
   padding:30px 26px;border-radius:var(--radius-lg);
   background:linear-gradient(160deg,var(--panel),#0A0A0D);

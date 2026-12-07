@@ -76,7 +76,6 @@ EMAIL = "ops@greymanprotection.co.za"
 ADDRESS = "466 Karel Trichardt Street, Mountainview, Pretoria"
 DIRECTORS = [
     ("Etienne", "Director", "+27 71 118 3257", "27711183257"),
-    ("Jacques", "Director", "+27 67 946 0812", "27679460812"),
 ]
 
 # Build credit in the footer. Both verified to return 200 before being linked.
@@ -1011,7 +1010,7 @@ def page_contact():
         </div>
 
         <div class="section__block">
-          <h2 class="section__title section__title--sm reveal">Our directors</h2>
+          <h2 class="section__title section__title--sm reveal">Our director{"s" if len(DIRECTORS) > 1 else ""}</h2>
           <div class="dir-grid">
 {dirs}
           </div>

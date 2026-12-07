@@ -36,13 +36,13 @@ Decodes in testing down to 12 mm. **Print it at 20 to 25 mm.**
 ## 2. vCard code, which depends on no domain at all
 
 **Payload:** a vCard. Scanning it offers to save Greyman Protection to the
-reader's contacts: both numbers, the ops address, the office address and the
+reader's contacts: Etienne's number, the ops address, the office address and the
 website. Nothing is fetched, so there is nothing to keep alive.
 
 `greyman-vcard-qr.svg` and `.png`.
 
 A vCard carries far more data than a URL, so the symbol is much denser: version
-15, **77 modules** against the URL code's 37. It decoded down to 20 mm in
+14, **73 modules** against the URL code's 37. It decoded down to 20 mm in
 simulation, but that is perfect ink on perfect paper. **Print this one at 25 to
 30 mm minimum**, and scan the physical proof before the full run.
 
